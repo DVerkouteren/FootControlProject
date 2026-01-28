@@ -1,0 +1,8 @@
+prefix=/home/team18/Desktop/FootControlProject/devel
+
+Name: my_sawyer_node
+Description: Description of my_sawyer_node
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
